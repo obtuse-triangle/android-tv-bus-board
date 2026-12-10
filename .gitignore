@@ -1,0 +1,8 @@
+.DS_Store
+*.apk
+*.ap_
+*.dex
+*.class
+build/
+dist/
+src/com/obtuse/busboard/Secrets.java
